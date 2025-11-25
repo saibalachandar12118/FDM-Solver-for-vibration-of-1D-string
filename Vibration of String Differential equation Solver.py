@@ -4,13 +4,13 @@ Simulation of a Vibrating String using the Finite Difference Method (FDM).
 
 This script numerically solves the classical 1-D wave equation:
 
-    ∂²u/∂t² = c² ∂²u/∂x²
+   ∂²u/∂t² + γ ∂u/∂t = c² ∂²u/∂x²
 
 which describes the transverse vibration of a stretched string.
 The solution is obtained using a central-difference approximation for both
 time and spatial derivatives.
 
-                                                               ****** Refer the Demo Video attached in the repository (Demonstration_Video_of_Vibration of string.Mp4) to refer the how this code works.....
+                     ****** Refer the Demo Video attached in the repository (Demonstration_Video_of_Vibration of string.Mp4) to refer the how this code works.....
 
 Initial Condition:
     The string is pulled upward at 1/3 of its length and released from rest.
